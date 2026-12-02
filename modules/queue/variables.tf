@@ -17,6 +17,8 @@ variable "queues" {
     # The visibility timeout for the queue. An integer from 0 to 43200 (12 hours)
     visibility_timeout_seconds = optional(number, 30)
     message_retention_seconds  = optional(number, 345600)
+    # Long polling wait for ReceiveMessage. An integer from 0 to 20
+    receive_wait_time_seconds = optional(number, 0)
   }))
   default = {}
 }

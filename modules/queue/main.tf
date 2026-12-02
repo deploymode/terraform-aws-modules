@@ -53,6 +53,7 @@ module "queue" {
   deduplication_scope         = each.value.fifo_queue ? each.value.deduplication_scope : null
   content_based_deduplication = each.value.content_based_deduplication
   message_retention_seconds   = each.value.message_retention_seconds
+  receive_wait_time_seconds   = each.value.receive_wait_time_seconds
 
   tags = module.this.tags
 }
